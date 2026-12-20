@@ -1,0 +1,8 @@
+{
+  "class_names": [
+    "cardboard",
+    "glass",
+    "metal",
+    "plastic"
+  ]
+}

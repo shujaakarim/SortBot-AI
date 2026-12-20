@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+.venv/
+
+# Dataset files (too large for GitHub; app uses the saved model)
+dataset/raw/
+dataset/processed/
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
