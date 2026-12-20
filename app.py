@@ -178,6 +178,41 @@ st.markdown(
         font-size: 0.86rem;
         line-height: 1.65;
     }
+    @media (max-width: 900px) {
+        .bin-grid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+        }
+    }
+    @media (max-width: 640px) {
+        .block-container {
+            padding-top: 3.25rem;
+            padding-left: 1rem;
+            padding-right: 1rem;
+            padding-bottom: 4rem;
+        }
+        .brand-title {
+            font-size: 1.55rem;
+        }
+        .brand-subtitle {
+            font-size: 0.95rem;
+        }
+        .result-value {
+            font-size: 1.25rem;
+        }
+        .bin-box {
+            padding: 0.6rem;
+            font-size: 0.82rem;
+        }
+        .bin-box img {
+            height: 105px;
+        }
+        .app-footer {
+            margin-top: 2rem;
+            margin-bottom: 2.5rem;
+            font-size: 0.8rem;
+        }
+    }
     div.stButton > button {
         background-color: #ffffff;
         color: #145c2e;
